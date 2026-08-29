@@ -7,6 +7,7 @@
 texture = ExtResource("2_ldmh8")
 0:0/0 = 0
 1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 2:0/0 = 0
 3:0/0 = 0
 3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
@@ -22,10 +23,12 @@ texture = ExtResource("2_ldmh8")
 11:0/0 = 0
 0:1/0 = 0
 1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 2:1/0 = 0
 3:1/0 = 0
 3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 5:1/0 = 0
 5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 6:1/0 = 0
@@ -143,7 +146,8 @@ position = Vector2(-153, -80)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1195415573]
 position = Vector2(21, 8)
-zoom = Vector2(3, 3)
+offset = Vector2(20, 0)
+zoom = Vector2(2.5, 2.5)
 
 [node name="TileMap" type="TileMap" parent="." unique_id=732848962]
 tile_set = SubResource("TileSet_c0nug")
