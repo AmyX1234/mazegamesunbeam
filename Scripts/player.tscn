@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://chpy8owv3rxyq"]
 
-[ext_resource type="Script" uid="uid://bbcpgmgjxvef0" path="res://Scripts/player.gd" id="1_0bb2n"]
 [ext_resource type="Texture2D" uid="uid://bh6f47nanhqda" path="res://Assets/Sprites/other new walk .png" id="4_tnia3"]
 [ext_resource type="Texture2D" uid="uid://ckde23lwjgh5r" path="res://Assets/Sprites/new walk -7.png" id="5_e30d2"]
 [ext_resource type="Texture2D" uid="uid://bi3urskewc3c" path="res://Assets/Sprites/other front view walking .png" id="5_uwfu8"]
@@ -48,13 +47,14 @@ animations = [{
 radius = 7.071068
 
 [node name="Player" type="CharacterBody2D" unique_id=132560610]
-script = ExtResource("1_0bb2n")
+z_index = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1465132007]
 position = Vector2(2, -5)
 scale = Vector2(0.037419368, 0.03274105)
 sprite_frames = SubResource("SpriteFrames_c0nug")
 animation = &"WalkUp"
+frame_progress = 0.63994575
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=569431879]
 position = Vector2(2, -7)

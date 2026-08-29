@@ -45,6 +45,5 @@ func _physics_process(delta: float) -> void:
 	elif direction_y > 0:
 		animated_sprite.play("WalkDown")
 	
-
 	move_and_slide()
 	

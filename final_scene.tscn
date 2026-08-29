@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://05x12b7k3odf"]
+
+[ext_resource type="Script" uid="uid://cvvt331t48st" path="res://final_scene.gd" id="1_qj04j"]
+
+[node name="Area2D" type="Area2D" unique_id=1125125869]
+script = ExtResource("1_qj04j")
+next_scene = null
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1284588577]
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
