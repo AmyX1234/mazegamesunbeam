@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://chpy8owv3rxyq" path="res://Scripts/player.tscn" id="1_jl71k"]
 [ext_resource type="Texture2D" uid="uid://dp44hw2t62qnx" path="res://brackeys_platformer_assets/sprites/world_tileset.png" id="2_ldmh8"]
-[ext_resource type="PackedScene" uid="uid://dfvgqbt2up0uy" path="res://Scripts/chest.tscn" id="3_k4e5c"]
+[ext_resource type="AudioStream" uid="uid://daer0p3l1tabn" path="res://Assets/Music/2017-04-14_-_Happy_Dreams_-_David_Fesliyan.mp3" id="3_k4e5c"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k4e5c"]
 texture = ExtResource("2_ldmh8")
@@ -157,3 +157,7 @@ layer_0/tile_data = PackedInt32Array(393259, 0, 1, 458787, 0, 1, 458788, 0, 1, 4
 
 [node name="Area2D" parent="." unique_id=895573147 instance=ExtResource("3_k4e5c")]
 position = Vector2(249, 88)
+
+[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=1909134195]
+stream = ExtResource("3_k4e5c")
+autoplay = true
