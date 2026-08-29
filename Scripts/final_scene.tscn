@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://05x12b7k3odf"]
+
+[ext_resource type="Script" uid="uid://cvvt331t48st" path="res://Scripts/final_scene.gd" id="1_x4j8m"]
+[ext_resource type="Texture2D" uid="uid://ce8mphthf3jxd" path="res://Assets/Sprites/new bush.png" id="2_rveg1"]
+[ext_resource type="Texture2D" uid="uid://dwji82g6m52pp" path="res://Assets/Sprites/soda can .png" id="3_ny5mq"]
+[ext_resource type="Texture2D" uid="uid://bsvlt3tnxytwj" path="res://Assets/Sprites/chest-pixilart.png" id="4_4a4xb"]
+[ext_resource type="Texture2D" uid="uid://bqtulh7iw5ybf" path="res://Assets/Sprites/THE ENDddD.png" id="5_jafws"]
+
+[node name="Area2D" type="Area2D" unique_id=1125125869]
+script = ExtResource("1_x4j8m")
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1833439808]
+offset_left = -1944.0
+offset_top = -1412.0
+offset_right = 3934.0
+offset_bottom = 2548.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1284588577]
+
+[node name="NewBush" type="Sprite2D" parent="." unique_id=1100237457]
+position = Vector2(1285, 1440)
+texture = ExtResource("2_rveg1")
+
+[node name="SodaCan" type="Sprite2D" parent="." unique_id=516634664]
+position = Vector2(-521, 1637.9999)
+scale = Vector2(1.2392578, 1.4184028)
+texture = ExtResource("3_ny5mq")
+
+[node name="ChestPixilart" type="Sprite2D" parent="." unique_id=1468944187]
+position = Vector2(369.00024, 15.000122)
+scale = Vector2(9.941405, 8.274306)
+texture = ExtResource("4_4a4xb")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=705125328]
+
+[node name="TheEnDddD" type="Sprite2D" parent="." unique_id=1800395450]
+position = Vector2(554, 666)
+scale = Vector2(1.653125, 1.4357638)
+texture = ExtResource("5_jafws")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=438086161]
+position = Vector2(529, 722)
+zoom = Vector2(0.35, 0.35)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

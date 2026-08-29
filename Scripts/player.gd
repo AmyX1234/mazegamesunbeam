@@ -5,7 +5,7 @@ const SPEED = 100.0
 const JUMP_VELOCITY = -500.0
 
 @onready var animated_sprite = $AnimatedSprite2D
-
+# Expose the target scene path in the Inspector so you can easily pick the next level
 
 func _physics_process(delta: float) -> void:
 	## Add the gravity.

@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://chpy8owv3rxyq" path="res://Scripts/player.tscn" id="1_jl71k"]
 [ext_resource type="Texture2D" uid="uid://dp44hw2t62qnx" path="res://brackeys_platformer_assets/sprites/world_tileset.png" id="2_ldmh8"]
+[ext_resource type="Script" uid="uid://bbcpgmgjxvef0" path="res://Scripts/player.gd" id="2_vmat3"]
 [ext_resource type="AudioStream" uid="uid://daer0p3l1tabn" path="res://Assets/Music/2017-04-14_-_Happy_Dreams_-_David_Fesliyan.mp3" id="3_k4e5c"]
 [ext_resource type="PackedScene" uid="uid://dadgw72b1bmhp" path="res://Scripts/chest.tscn" id="4_vsxbn"]
 [ext_resource type="Texture2D" uid="uid://dhlk05xljx11y" path="res://Assets/Sprites/bush.png" id="5_0p57j"]
@@ -146,6 +147,7 @@ sources/0 = SubResource("TileSetAtlasSource_k4e5c")
 
 [node name="Player" parent="." unique_id=132560610 instance=ExtResource("1_jl71k")]
 position = Vector2(-150, -80)
+script = ExtResource("2_vmat3")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1195415573]
 position = Vector2(21, 8)
@@ -164,6 +166,7 @@ autoplay = true
 [node name="Chest" parent="." unique_id=2029707535 instance=ExtResource("4_vsxbn")]
 position = Vector2(246, 90)
 script = ExtResource("5_4n3wb")
+next_scene = "uid://05x12b7k3odf"
 
 [node name="Bush" type="Sprite2D" parent="." unique_id=1366280008]
 position = Vector2(140, 91.00001)
@@ -175,3 +178,5 @@ position = Vector2(71, 79)
 rotation = 1.5707964
 scale = Vector2(0.07551021, 0.049311917)
 texture = ExtResource("5_0p57j")
+
+[connection signal="body_entered" from="Chest" to="Chest" method="_on_body_entered"]

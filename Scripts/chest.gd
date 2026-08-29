@@ -1,5 +1,5 @@
 extends Area2D
-
+@export_file("*.tscn") var next_scene: String
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -9,3 +9,12 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
+
+
+func _on_body_entered(body: Node2D) -> void:
+# Verify that the colliding object is the player
+	if body.is_in_group("Player") or body.name == "Player":
+		if next_scene != "":
+			get_tree().change_scene_to_file(next_scene)
+		else:
+			print("No next scene assigned in the Inspector!")
