@@ -57,19 +57,18 @@ animations = [{
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_c0nug"]
-radius = 12.0415945
+radius = 3.1622777
 
 [node name="Player" type="CharacterBody2D" unique_id=132560610]
 script = ExtResource("1_0bb2n")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1465132007]
-position = Vector2(238, 136)
-scale = Vector2(0.73697925, 0.5235419)
+position = Vector2(-1, -13)
+scale = Vector2(0.686, 1)
 sprite_frames = SubResource("SpriteFrames_c0nug")
-animation = &"WalkLeft"
+animation = &"idle"
 autoplay = "idle"
-frame_progress = 0.8345082
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=569431879]
-position = Vector2(-1, -13)
+position = Vector2(-1, -6)
 shape = SubResource("CircleShape2D_c0nug")
