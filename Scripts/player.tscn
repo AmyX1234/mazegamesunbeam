@@ -1,29 +1,27 @@
 [gd_scene format=3 uid="uid://chpy8owv3rxyq"]
 
 [ext_resource type="Script" uid="uid://bbcpgmgjxvef0" path="res://Scripts/player.gd" id="1_0bb2n"]
-[ext_resource type="Texture2D" uid="uid://fqm7uo0dbpqo" path="res://brackeys_platformer_assets/sprites/knight.png" id="1_4flbx"]
 [ext_resource type="Texture2D" uid="uid://b5yrpws741qyh" path="res://Assets/Sprites/one side view for the walk.png" id="2_l3cwt"]
 [ext_resource type="Texture2D" uid="uid://cs4jnoqehiyka" path="res://Assets/Sprites/one side view not walking.png" id="3_uwfu8"]
 [ext_resource type="Texture2D" uid="uid://bek4orra6wfui" path="res://Assets/Sprites/other side view walking.png" id="4_tnia3"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_onrkg"]
-atlas = ExtResource("1_4flbx")
-region = Rect2(0, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_i3pqv"]
-atlas = ExtResource("1_4flbx")
-region = Rect2(32, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_hqtel"]
-atlas = ExtResource("1_4flbx")
-region = Rect2(64, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_sweqy"]
-atlas = ExtResource("1_4flbx")
-region = Rect2(96, 0, 32, 32)
+[ext_resource type="Texture2D" uid="uid://bi3urskewc3c" path="res://Assets/Sprites/other front view walking .png" id="5_uwfu8"]
+[ext_resource type="Texture2D" uid="uid://bum0tblg33i2d" path="res://Assets/Sprites/front view walking -2.png" id="6_tnia3"]
+[ext_resource type="Texture2D" uid="uid://bp5otcsxlb4kp" path="res://Assets/Sprites/back view walking-6.png" id="9_i042p"]
+[ext_resource type="Texture2D" uid="uid://xx35oivxvn0e" path="res://Assets/Sprites/back view walking-5.png" id="10_bj1fc"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_c0nug"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_uwfu8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_tnia3")
+}],
+"loop": 1,
+"name": &"WalkDown",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("2_l3cwt")
@@ -35,40 +33,33 @@ animations = [{
 "texture": ExtResource("4_tnia3")
 }],
 "loop": 1,
-"name": &"WalkLeft",
+"name": &"WalkLeftRight",
 "speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_onrkg")
+"texture": ExtResource("9_i042p")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_i3pqv")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_hqtel")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_sweqy")
+"texture": ExtResource("10_bj1fc")
 }],
 "loop": 1,
-"name": &"idle",
-"speed": 10.0
+"name": &"WalkUp",
+"speed": 5.0
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_c0nug"]
-radius = 3.1622777
+radius = 3.0
 
 [node name="Player" type="CharacterBody2D" unique_id=132560610]
 script = ExtResource("1_0bb2n")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1465132007]
-position = Vector2(-1, -13)
-scale = Vector2(0.686, 1)
+position = Vector2(2, -5)
+scale = Vector2(0.037419368, 0.03274105)
 sprite_frames = SubResource("SpriteFrames_c0nug")
-animation = &"idle"
-autoplay = "idle"
+animation = &"WalkLeftRight"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=569431879]
-position = Vector2(-1, -6)
+position = Vector2(0, -3)
 shape = SubResource("CircleShape2D_c0nug")
