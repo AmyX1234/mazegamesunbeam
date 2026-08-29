@@ -17,6 +17,7 @@ animations = [{
 size = Vector2(14, 14)
 
 [node name="Area2D" type="Area2D" unique_id=2029707535]
+collision_layer = 3
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1487149187]
 position = Vector2(2, -0.99999994)
