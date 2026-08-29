@@ -45,7 +45,7 @@ animations = [{
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_c0nug"]
-radius = 8.062258
+radius = 7.071068
 
 [node name="Player" type="CharacterBody2D" unique_id=132560610]
 script = ExtResource("1_0bb2n")
@@ -54,8 +54,8 @@ script = ExtResource("1_0bb2n")
 position = Vector2(2, -5)
 scale = Vector2(0.037419368, 0.03274105)
 sprite_frames = SubResource("SpriteFrames_c0nug")
-animation = &"WalkLeftRight"
+animation = &"WalkUp"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=569431879]
-position = Vector2(3, -8)
+position = Vector2(2, -7)
 shape = SubResource("CircleShape2D_c0nug")
