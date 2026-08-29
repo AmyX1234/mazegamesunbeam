@@ -1,8 +1,10 @@
 extends CharacterBody2D
 
 
-const SPEED = 200.0
+const SPEED = 100.0
 const JUMP_VELOCITY = -500.0
+
+@onready var animated_sprite = $AnimatedSprite2D
 
 
 func _physics_process(delta: float) -> void:
@@ -27,5 +29,22 @@ func _physics_process(delta: float) -> void:
 		velocity.y = direction_y * SPEED
 	else:
 		velocity.y = move_toward(velocity.y, 0, SPEED)
+		
+	# Flip the Sprite
+	if direction_x > 0:
+		animated_sprite.flip_h = true
+	elif direction_x < 0:
+		animated_sprite.flip_h = false
+		
+		
+	#Play Animation
+	if direction_x != 0:
+		animated_sprite.play("WalkLeftRight")
+	elif direction_y < 0:
+		animated_sprite.play("WalkUp")
+	elif direction_y > 0:
+		animated_sprite.play("WalkDown")
+	
+
 	move_and_slide()
 	

@@ -136,6 +136,7 @@ position = Vector2(22, 28)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1195415573]
 position = Vector2(21, 8)
+zoom = Vector2(3, 3)
 
 [node name="TileMap" type="TileMap" parent="." unique_id=732848962]
 tile_set = SubResource("TileSet_c0nug")
