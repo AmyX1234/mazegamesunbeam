@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dfvgqbt2up0uy"]
+
+[ext_resource type="Texture2D" uid="uid://bsvlt3tnxytwj" path="res://Assets/Sprites/chest-pixilart.png" id="1_rc5j5"]
+[ext_resource type="Texture2D" uid="uid://dterj2ebd0u75" path="res://Assets/Sprites/Closed chest.png" id="2_vf7oe"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lvxce"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_vf7oe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_rc5j5")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lvxce"]
+size = Vector2(28, 18.75)
+
+[node name="Area2D" type="Area2D" unique_id=895573147]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1984780701]
+scale = Vector2(0.1, 0.1)
+sprite_frames = SubResource("SpriteFrames_lvxce")
+frame_progress = 0.24684401
+speed_scale = 0.485
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=242113134]
+position = Vector2(-3, 3.375)
+shape = SubResource("RectangleShape2D_lvxce")
