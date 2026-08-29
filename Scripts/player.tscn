@@ -1,9 +1,8 @@
 [gd_scene format=3 uid="uid://chpy8owv3rxyq"]
 
 [ext_resource type="Script" uid="uid://bbcpgmgjxvef0" path="res://Scripts/player.gd" id="1_0bb2n"]
-[ext_resource type="Texture2D" uid="uid://b5yrpws741qyh" path="res://Assets/Sprites/one side view for the walk.png" id="2_l3cwt"]
-[ext_resource type="Texture2D" uid="uid://cs4jnoqehiyka" path="res://Assets/Sprites/one side view not walking.png" id="3_uwfu8"]
-[ext_resource type="Texture2D" uid="uid://bek4orra6wfui" path="res://Assets/Sprites/other side view walking.png" id="4_tnia3"]
+[ext_resource type="Texture2D" uid="uid://bh6f47nanhqda" path="res://Assets/Sprites/other new walk .png" id="4_tnia3"]
+[ext_resource type="Texture2D" uid="uid://ckde23lwjgh5r" path="res://Assets/Sprites/new walk -7.png" id="5_e30d2"]
 [ext_resource type="Texture2D" uid="uid://bi3urskewc3c" path="res://Assets/Sprites/other front view walking .png" id="5_uwfu8"]
 [ext_resource type="Texture2D" uid="uid://bum0tblg33i2d" path="res://Assets/Sprites/front view walking -2.png" id="6_tnia3"]
 [ext_resource type="Texture2D" uid="uid://bp5otcsxlb4kp" path="res://Assets/Sprites/back view walking-6.png" id="9_i042p"]
@@ -24,13 +23,10 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_l3cwt")
-}, {
-"duration": 1.0,
-"texture": ExtResource("3_uwfu8")
-}, {
-"duration": 1.0,
 "texture": ExtResource("4_tnia3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_e30d2")
 }],
 "loop": 1,
 "name": &"WalkLeftRight",
@@ -49,7 +45,7 @@ animations = [{
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_c0nug"]
-radius = 3.0
+radius = 8.062258
 
 [node name="Player" type="CharacterBody2D" unique_id=132560610]
 script = ExtResource("1_0bb2n")
@@ -61,5 +57,5 @@ sprite_frames = SubResource("SpriteFrames_c0nug")
 animation = &"WalkLeftRight"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=569431879]
-position = Vector2(0, -3)
+position = Vector2(3, -8)
 shape = SubResource("CircleShape2D_c0nug")

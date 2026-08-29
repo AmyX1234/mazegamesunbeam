@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cs4jnoqehiyka"
-path="res://.godot/imported/one side view not walking.png-fca08c58bb856db73f652904b0c03c68.ctex"
+uid="uid://bh6f47nanhqda"
+path="res://.godot/imported/other new walk .png-cc671fa106484d5a4a92c138eb36707e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprites/one side view not walking.png"
-dest_files=["res://.godot/imported/one side view not walking.png-fca08c58bb856db73f652904b0c03c68.ctex"]
+source_file="res://Assets/Sprites/other new walk .png"
+dest_files=["res://.godot/imported/other new walk .png-cc671fa106484d5a4a92c138eb36707e.ctex"]
 
 [params]
 
